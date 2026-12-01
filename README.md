@@ -70,4 +70,4 @@ All sample documents (vendors, people, numbers, IDs) are fictional.
 
 ---
 
-Need this connected to your inbox and accounting software? **[Upwork profile link]**
+Need this connected to your inbox and accounting software? **[Upwork profile](https://www.upwork.com/freelancers/miracautomation)**
