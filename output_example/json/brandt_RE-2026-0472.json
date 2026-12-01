@@ -1,0 +1,31 @@
+{
+  "file": "brandt_RE-2026-0472.pdf",
+  "status": "OK",
+  "issues": [],
+  "method": "rules",
+  "vendor_name": "Brandt & Söhne Technik GmbH",
+  "vendor_tax_id": "DE 811 202 554",
+  "invoice_number": "RE-2026-0472",
+  "invoice_date": "2026-11-24",
+  "due_date": "2026-12-24",
+  "currency": "EUR",
+  "bill_to": null,
+  "subtotal": 612.0,
+  "tax_amount": 116.28,
+  "tax_rate_percent": 19.0,
+  "total": 728.28,
+  "line_items": [
+    {
+      "description": "Proximity sensor M18",
+      "quantity": 10.0,
+      "unit_price": 42.3,
+      "amount": 423.0
+    },
+    {
+      "description": "Connector cable 5m",
+      "quantity": 10.0,
+      "unit_price": 18.9,
+      "amount": 189.0
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "file": "peak-hvac_PHS-7790.pdf",
+  "status": "OK",
+  "issues": [],
+  "method": "rules",
+  "vendor_name": "Peak HVAC Services",
+  "vendor_tax_id": null,
+  "invoice_number": "PHS-7790",
+  "invoice_date": "2026-11-25",
+  "due_date": "2026-12-10",
+  "currency": "USD",
+  "bill_to": null,
+  "subtotal": 291.5,
+  "tax_amount": 0.0,
+  "tax_rate_percent": null,
+  "total": 291.5,
+  "line_items": [
+    {
+      "description": "Condensate pump replacement",
+      "quantity": 1.0,
+      "unit_price": 164.0,
+      "amount": 164.0
+    },
+    {
+      "description": "Service labour (hours)",
+      "quantity": 1.5,
+      "unit_price": 85.0,
+      "amount": 127.5
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "file": "peak-hvac_PHS-7781_resent.pdf",
+  "status": "REVIEW",
+  "issues": [
+    "duplicate of peak-hvac_PHS-7781.pdf"
+  ],
+  "method": "rules",
+  "vendor_name": "Peak HVAC Services",
+  "vendor_tax_id": null,
+  "invoice_number": "PHS-7781",
+  "invoice_date": "2026-11-18",
+  "due_date": "2026-12-03",
+  "currency": "USD",
+  "bill_to": null,
+  "subtotal": 399.6,
+  "tax_amount": 0.0,
+  "tax_rate_percent": null,
+  "total": 399.6,
+  "line_items": [
+    {
+      "description": "Air filter 20x25x2",
+      "quantity": 4.0,
+      "unit_price": 12.4,
+      "amount": 49.6
+    },
+    {
+      "description": "Service labour (hours)",
+      "quantity": 3.0,
+      "unit_price": 85.0,
+      "amount": 255.0
+    },
+    {
+      "description": "Refrigerant R-454B (lb)",
+      "quantity": 2.5,
+      "unit_price": 38.0,
+      "amount": 95.0
+    }
+  ]
+}

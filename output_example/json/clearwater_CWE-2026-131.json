@@ -1,0 +1,31 @@
+{
+  "file": "clearwater_CWE-2026-131.pdf",
+  "status": "OK",
+  "issues": [],
+  "method": "rules",
+  "vendor_name": "Clearwater Electrical Ltd",
+  "vendor_tax_id": "GB 284 5521 07",
+  "invoice_number": "CWE-2026-131",
+  "invoice_date": "2026-11-20",
+  "due_date": "2026-12-04",
+  "currency": "GBP",
+  "bill_to": null,
+  "subtotal": 526.0,
+  "tax_amount": 105.2,
+  "tax_rate_percent": 20.0,
+  "total": 631.2,
+  "line_items": [
+    {
+      "description": "EICR inspection - 3 floors",
+      "quantity": 7.0,
+      "unit_price": 58.0,
+      "amount": 406.0
+    },
+    {
+      "description": "Report and certificate",
+      "quantity": 1.0,
+      "unit_price": 120.0,
+      "amount": 120.0
+    }
+  ]
+}

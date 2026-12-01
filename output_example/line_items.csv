@@ -1,0 +1,31 @@
+file,invoice_number,line,description,quantity,unit_price,amount
+brandt_RE-2026-0457.pdf,RE-2026-0457,1,Frequency inverter 7.5 kW,2.0,1180.0,2360.0
+brandt_RE-2026-0457.pdf,RE-2026-0457,2,EMC filter,2.0,214.5,429.0
+brandt_RE-2026-0457.pdf,RE-2026-0457,3,Commissioning (hours),6.0,96.0,576.0
+brandt_RE-2026-0472.pdf,RE-2026-0472,1,Proximity sensor M18,10.0,42.3,423.0
+brandt_RE-2026-0472.pdf,RE-2026-0472,2,Connector cable 5m,10.0,18.9,189.0
+clearwater_CWE-2026-118.pdf,CWE-2026-118,1,Fault finding - distribution board,3.5,62.0,217.0
+clearwater_CWE-2026-118.pdf,CWE-2026-118,2,Emergency call-out,1.0,95.0,95.0
+clearwater_CWE-2026-118.pdf,CWE-2026-118,3,RCBO replacement (labour),2.0,62.0,124.0
+clearwater_CWE-2026-131.pdf,CWE-2026-131,1,EICR inspection - 3 floors,7.0,58.0,406.0
+clearwater_CWE-2026-131.pdf,CWE-2026-131,2,Report and certificate,1.0,120.0,120.0
+northline_NIS-10421.pdf,NIS-10421,1,Grease cartridge 14oz,10.0,6.75,67.5
+northline_NIS-10421.pdf,NIS-10421,2,V-belt A42,6.0,9.4,56.4
+northline_NIS-10421.pdf,NIS-10421,3,Hex bolt M12x60 (box of 25),2.0,18.2,36.4
+northline_NIS-10421.pdf,NIS-10421,4,Nitrile gloves L (box),4.0,11.5,46.0
+northline_NIS-10437.pdf,NIS-10437,1,Ball bearing 6205-2RS,12.0,4.85,58.2
+northline_NIS-10437.pdf,NIS-10437,2,Nitrile gloves L (box),4.0,11.5,46.0
+northline_NIS-10437.pdf,NIS-10437,3,"Safety glasses, clear",12.0,3.95,47.4
+northline_NIS-10452.pdf,NIS-10452,1,Grease cartridge 14oz,10.0,6.75,67.5
+northline_NIS-10452.pdf,NIS-10452,2,"Safety glasses, clear",12.0,3.95,47.4
+northline_NIS-10452.pdf,NIS-10452,3,Ball bearing 6205-2RS,12.0,4.85,58.2
+northline_NIS-10452.pdf,NIS-10452,4,Nitrile gloves L (box),4.0,11.5,46.0
+northline_NIS-10452.pdf,NIS-10452,5,Hex bolt M12x60 (box of 25),2.0,18.2,36.4
+peak-hvac_PHS-7781.pdf,PHS-7781,1,Air filter 20x25x2,4.0,12.4,49.6
+peak-hvac_PHS-7781.pdf,PHS-7781,2,Service labour (hours),3.0,85.0,255.0
+peak-hvac_PHS-7781.pdf,PHS-7781,3,Refrigerant R-454B (lb),2.5,38.0,95.0
+peak-hvac_PHS-7781_resent.pdf,PHS-7781,1,Air filter 20x25x2,4.0,12.4,49.6
+peak-hvac_PHS-7781_resent.pdf,PHS-7781,2,Service labour (hours),3.0,85.0,255.0
+peak-hvac_PHS-7781_resent.pdf,PHS-7781,3,Refrigerant R-454B (lb),2.5,38.0,95.0
+peak-hvac_PHS-7790.pdf,PHS-7790,1,Condensate pump replacement,1.0,164.0,164.0
+peak-hvac_PHS-7790.pdf,PHS-7790,2,Service labour (hours),1.5,85.0,127.5

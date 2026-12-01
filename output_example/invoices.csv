@@ -1,0 +1,12 @@
+file,status,issues,method,vendor_name,vendor_tax_id,invoice_number,invoice_date,due_date,currency,bill_to,subtotal,tax_amount,tax_rate_percent,total
+brandt_RE-2026-0457.pdf,OK,,rules,Brandt & Söhne Technik GmbH,DE 811 202 554,RE-2026-0457,2026-11-12,2026-12-12,EUR,,3365.0,639.35,19.0,4004.35
+brandt_RE-2026-0472.pdf,OK,,rules,Brandt & Söhne Technik GmbH,DE 811 202 554,RE-2026-0472,2026-11-24,2026-12-24,EUR,,612.0,116.28,19.0,728.28
+clearwater_CWE-2026-118.pdf,OK,,rules,Clearwater Electrical Ltd,GB 284 5521 07,CWE-2026-118,2026-11-09,2026-11-23,GBP,,436.0,87.2,20.0,523.2
+clearwater_CWE-2026-131.pdf,OK,,rules,Clearwater Electrical Ltd,GB 284 5521 07,CWE-2026-131,2026-11-20,2026-12-04,GBP,,526.0,105.2,20.0,631.2
+northline_NIS-10421.pdf,OK,,rules,Northline Industrial Supply,31-7745120,NIS-10421,2026-11-03,2026-12-03,USD,,206.3,17.02,8.25,223.32
+northline_NIS-10437.pdf,OK,,rules,Northline Industrial Supply,31-7745120,NIS-10437,2026-11-16,2026-12-16,USD,,151.6,12.51,8.25,164.11
+northline_NIS-10452.pdf,REVIEW,total 286.58 != subtotal + tax 276.58,rules,Northline Industrial Supply,31-7745120,NIS-10452,2026-11-23,2026-12-23,USD,,255.5,21.08,8.25,286.58
+peak-hvac_PHS-7781.pdf,OK,,rules,Peak HVAC Services,,PHS-7781,2026-11-18,2026-12-03,USD,,399.6,0.0,,399.6
+peak-hvac_PHS-7781_resent.pdf,REVIEW,duplicate of peak-hvac_PHS-7781.pdf,rules,Peak HVAC Services,,PHS-7781,2026-11-18,2026-12-03,USD,,399.6,0.0,,399.6
+peak-hvac_PHS-7790.pdf,OK,,rules,Peak HVAC Services,,PHS-7790,2026-11-25,2026-12-10,USD,,291.5,0.0,,291.5
+receipt_photo_quick-hardware.jpg,SKIPPED,image file - run with an ANTHROPIC_API_KEY to read photos and scans,-,,,,,,,,,,,

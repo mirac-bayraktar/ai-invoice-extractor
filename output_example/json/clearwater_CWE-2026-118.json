@@ -1,0 +1,37 @@
+{
+  "file": "clearwater_CWE-2026-118.pdf",
+  "status": "OK",
+  "issues": [],
+  "method": "rules",
+  "vendor_name": "Clearwater Electrical Ltd",
+  "vendor_tax_id": "GB 284 5521 07",
+  "invoice_number": "CWE-2026-118",
+  "invoice_date": "2026-11-09",
+  "due_date": "2026-11-23",
+  "currency": "GBP",
+  "bill_to": null,
+  "subtotal": 436.0,
+  "tax_amount": 87.2,
+  "tax_rate_percent": 20.0,
+  "total": 523.2,
+  "line_items": [
+    {
+      "description": "Fault finding - distribution board",
+      "quantity": 3.5,
+      "unit_price": 62.0,
+      "amount": 217.0
+    },
+    {
+      "description": "Emergency call-out",
+      "quantity": 1.0,
+      "unit_price": 95.0,
+      "amount": 95.0
+    },
+    {
+      "description": "RCBO replacement (labour)",
+      "quantity": 2.0,
+      "unit_price": 62.0,
+      "amount": 124.0
+    }
+  ]
+}
